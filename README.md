@@ -15,8 +15,7 @@ A multimodal deep learning system for lung cancer risk assessment, combining:
 Built with Flask, PyTorch, and ReportLab (for PDF report generation).
 
 ## Status
-
-⚠️ **Work in progress.** The Flask app, templates, model architectures, and
+The Flask app, templates, model architectures, and
 preprocessing code are in place. Two integration modules are still needed
 before `/prediction` will run end-to-end:
 
